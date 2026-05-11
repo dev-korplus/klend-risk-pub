@@ -1,0 +1,13 @@
+[package]
+name = "kvaults"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+bs58 = "0.5"
+db = { path = "../db" }
+reqwest = { version = "0.11", features = ["blocking", "json"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde_json = "1"
